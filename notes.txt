@@ -1,0 +1,7 @@
+PS C:\Users\admin\Desktop\samplePy> python -m venv .venv
+PS C:\Users\admin\Desktop\samplePy> .\.venv\Scripts\activate
+(.venv) PS C:\Users\admin\Desktop\samplePy> pip install "fastapi[standard]"
+(.venv) PS C:\Users\admin\Desktop\samplePy> fastapi dev main.py
+
+
+reference : https://github.com/bradtraversy/fastapi-issue-tracker/tree/main
